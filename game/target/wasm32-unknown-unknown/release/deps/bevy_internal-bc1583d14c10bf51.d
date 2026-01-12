@@ -1,0 +1,9 @@
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/bevy_internal-bc1583d14c10bf51.d: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/prelude.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/default_plugins.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libbevy_internal-bc1583d14c10bf51.rlib: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/prelude.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/default_plugins.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libbevy_internal-bc1583d14c10bf51.rmeta: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/prelude.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/default_plugins.rs
+
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/lib.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/prelude.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_internal-0.15.3/src/default_plugins.rs:

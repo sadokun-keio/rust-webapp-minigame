@@ -1,0 +1,1 @@
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/game.wasm: /Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/src/lib.rs

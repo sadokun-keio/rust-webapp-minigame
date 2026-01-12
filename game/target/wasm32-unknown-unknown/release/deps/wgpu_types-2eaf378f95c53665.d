@@ -1,0 +1,10 @@
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/wgpu_types-2eaf378f95c53665.d: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/assertions.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/counters.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/math.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libwgpu_types-2eaf378f95c53665.rlib: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/assertions.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/counters.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/math.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libwgpu_types-2eaf378f95c53665.rmeta: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/assertions.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/counters.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/math.rs
+
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/lib.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/assertions.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/counters.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-types-23.0.0/src/math.rs:

@@ -1,0 +1,9 @@
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/accesskit_winit-619e421a23099d52.d: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/mod.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/null.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libaccesskit_winit-619e421a23099d52.rlib: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/mod.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/null.rs
+
+/Users/ryunosukesado/.gemini/antigravity/scratch/rust-webapp-minigame/game/target/wasm32-unknown-unknown/release/deps/libaccesskit_winit-619e421a23099d52.rmeta: /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/lib.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/mod.rs /Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/null.rs
+
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/lib.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/mod.rs:
+/Users/ryunosukesado/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.23.1/src/platform_impl/null.rs:
